@@ -1,0 +1,4 @@
+1. cek lighthouse
+2. kode html nya -> udh semantic atau blm?
+3. analytic dan speed nya udh oke atau blm?
+4. marketing

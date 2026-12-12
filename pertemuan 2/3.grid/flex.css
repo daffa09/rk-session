@@ -1,0 +1,21 @@
+.card {
+  height: 50px;
+  width: 100px;
+  background-color: pink;
+  text-align: center;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.flexbox-layout {
+  display: flex;
+  gap: 24px;
+}
+
+.kolom {
+  flex: 1;
+}

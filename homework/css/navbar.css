@@ -1,0 +1,31 @@
+/* Navbar */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: auto;
+}
+
+nav li {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav li ul {
+  font-size: medium;
+  cursor: pointer;
+}
+
+nav li ul:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+nav .logo {
+  font-size: 50px;
+  color: #0e0e0e;
+  font-weight: bold;
+}
