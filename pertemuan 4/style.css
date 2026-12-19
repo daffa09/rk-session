@@ -1,0 +1,13 @@
+body {
+  background-color: bisque;
+}
+
+body.dark {
+  background-color: #0F172A;
+  color: #F8FAFC;
+}
+
+body.blue {
+  background-color: #023577;
+  color: #F8FAFC;
+}
