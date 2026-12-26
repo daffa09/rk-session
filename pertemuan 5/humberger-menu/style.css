@@ -1,0 +1,24 @@
+#btn-menu {
+  display: none;
+  font-size: 26px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  #btn-menu {
+    display: block;
+  }
+
+  #menu {
+    display: none;
+    flex-direction: column;
+  }
+
+  #menu.buka {
+    display: flex;
+    width: 100%;
+  }
+}
